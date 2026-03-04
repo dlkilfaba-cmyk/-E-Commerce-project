@@ -1,0 +1,45 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.brand {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #374151;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.nav-link.active {
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.page-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.page {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+}
